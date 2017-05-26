@@ -1,5 +1,24 @@
 This page is currently a blog...
 
+26/5/2017:
+> More progress on generic stuff. Fixing some of my Qt components.
+> Qt is still quite  amazing, even though it's super old.
+> The code is getting better but it's still not perfect.
+> I'd love it to be more declarative. The problem is that
+> the data definition language (SQLAlchemy) is not expressive
+> enough to wire to the GUI language (Qt + some layer of a mine)
+> Because of that, all attempts to have a fully generic solution
+> have failed so far. But there must be a way... Because 50%
+> of the code I write is super dumb. What I'm aiming, I guess,
+> is "semantic code". That is, if my data says that "price" is
+> a fixed point number with a "€" unit, then I don't see any
+> added value in restating that at the GUI level. At the GUI
+> level, I must say I want the price to be input and the framework
+> must do it on its own. I feel this is what all the frameworks
+> do, but somehow, I didn't find anything doing that between
+> SQLAlchemy and PySide. Maybe the web world is more up to 
+> speed.
+
 24/5/2017 :
 > More work on making stuff more generic in the form handling code.
 > Form handling implies copying data from the view to the model.
