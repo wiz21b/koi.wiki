@@ -1,4 +1,6 @@
-This page is currently a blog...
+27/5/2017:
+> Ooooops, our server was partly down and the Koï demo was not
+> working anymore. this is now fixed. Sorry for any inconvenience.
 
 26/5/2017:
 > More progress on generic stuff. Fixing some of my Qt components.
