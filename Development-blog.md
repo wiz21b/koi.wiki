@@ -1,3 +1,27 @@
+15/6/2017:
+
+> Work on the quality module has been stopped because the customer who ordered
+> it has changed his mind : implementing a quality process (an ISO one to be exact)
+> is quite an expensive task (the software being the cheapest part of it).
+> So it represents a risk for the company.
+> 
+> But that’s not a problem. Implementing this quality module has revealed a fact :
+> we’re chasing the same Graal as other classical ERP : Koï must be easy to modify.
+> As I said before, I think the fact it is made with Python+well known frameworks
+> makes that easy, provided you do understand Python. But somehow the architecture
+> of Koï is still not clear. For example, creating a complex form is still 
+> not easy : you have to understand Qt, the logic of accepting/validating/refusing
+> the form is not clear, etc. We’ll spend some time on that.
+> 
+> The dream of making our own configuration DSL is still lingering. But
+> somehow, although that has maximum karma, the actual return on investment
+> still looks poor to me (making your own language is super tough, especially
+> when you consider that it must be production-ready and have decent tooling).
+>
+> Now development is a bit on pause because we are negociating with a new customer
+> an that takes time. Afterwards, we’ll have a month of well earned holidays.
+> See you then.
+
 27/5/2017:
 > Ooooops, our server was partly down and the Koï demo was not
 > working anymore. this is now fixed. Sorry for any inconvenience.
